@@ -227,6 +227,14 @@ export const translations = {
             },
             operationalProjects: [
                 {
+                    id: "animal-nexus",
+                    title: "AnimalNexus",
+                    description:
+                        "Plataforma web para gestionar una protectora de animales: expedientes, historial veterinario, adopciones, casas de acogida, voluntariado, inventario y economía, con un portal público de animales en adopción. Cada protectora ve solo sus datos y cada persona, lo que permite su rol. Se prueba sin registro: cada visita recibe su propia protectora ficticia, con datos, que se borra a las 24 horas.",
+                    href: "https://animalnexus-preview.animalnexus.workers.dev/demo",
+                    tags: ["React", "TypeScript", "Cloudflare Workers", "Hono", "Cloudflare D1", "Drizzle ORM"],
+                },
+                {
                     id: "es-estafa",
                     title: "¿Es Estafa?",
                     description:
@@ -242,14 +250,6 @@ export const translations = {
                     href: "https://didusleepwell.netlify.app/",
                     codeHref: "https://github.com/JoseAQuinto/DidUSleepWell",
                     tags: ["React Native", "Expo", "TypeScript", "AsyncStorage", "i18next", "Offline-first"],
-                },
-                {
-                    id: "animal-nexus",
-                    title: "AnimalNexus",
-                    description:
-                        "Plataforma web para gestionar una protectora de animales: expedientes, historial veterinario, adopciones, casas de acogida, voluntariado, inventario y economía, con un portal público de animales en adopción. Cada protectora ve solo sus datos y cada persona, lo que permite su rol. Se prueba sin registro: cada visita recibe su propia protectora ficticia, con datos, que se borra a las 24 horas.",
-                    href: "https://animalnexus-preview.animalnexus.workers.dev/demo",
-                    tags: ["React", "TypeScript", "Cloudflare Workers", "Hono", "Cloudflare D1", "Drizzle ORM"],
                 },
             ],
             about: {
@@ -916,6 +916,14 @@ export const translations = {
             },
             operationalProjects: [
                 {
+                    id: "animal-nexus",
+                    title: "AnimalNexus",
+                    description:
+                        "A web platform for running an animal shelter: animal records, veterinary history, adoptions, foster homes, volunteering, inventory and finances, with a public portal of animals up for adoption. Each shelter sees only its own data, and each person only what their role allows. No sign-up needed to try it: every visitor gets their own fictional shelter, full of data, which is deleted after 24 hours. Interface in Spanish.",
+                    href: "https://animalnexus-preview.animalnexus.workers.dev/demo",
+                    tags: ["React", "TypeScript", "Cloudflare Workers", "Hono", "Cloudflare D1", "Drizzle ORM"],
+                },
+                {
                     id: "es-estafa",
                     title: "Is It a Scam?",
                     description:
@@ -931,14 +939,6 @@ export const translations = {
                     href: "https://didusleepwell.netlify.app/",
                     codeHref: "https://github.com/JoseAQuinto/DidUSleepWell",
                     tags: ["React Native", "Expo", "TypeScript", "AsyncStorage", "i18next", "Offline-first"],
-                },
-                {
-                    id: "animal-nexus",
-                    title: "AnimalNexus",
-                    description:
-                        "A web platform for running an animal shelter: animal records, veterinary history, adoptions, foster homes, volunteering, inventory and finances, with a public portal of animals up for adoption. Each shelter sees only its own data, and each person only what their role allows. No sign-up needed to try it: every visitor gets their own fictional shelter, full of data, which is deleted after 24 hours. Interface in Spanish.",
-                    href: "https://animalnexus-preview.animalnexus.workers.dev/demo",
-                    tags: ["React", "TypeScript", "Cloudflare Workers", "Hono", "Cloudflare D1", "Drizzle ORM"],
                 },
             ],
             about: {
