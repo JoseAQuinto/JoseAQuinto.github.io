@@ -7,25 +7,10 @@ Fecha: 21/11/2026 · Rama de trabajo: `redesign/portfolio-20261121`
 | Qué | Valor |
 | --- | --- |
 | Rama predeterminada | `main` (verificado con `git ls-remote`) |
-| Versión publicada (`origin/main`) al empezar | `335ba96b6b43f7d1e8a542622c23503cedc6f166` |
-| HEAD local al empezar | `335ba96b6b43f7d1e8a542622c23503cedc6f166` (misma versión, árbol limpio) |
-| Etiqueta anotada de respaldo | `pre-portfolio-redesign-20261121-1627` → `335ba96…` |
-| Rama remota de respaldo | `backup/pre-portfolio-redesign-20261121-1627` → `335ba96…` |
+| Versión publicada (`origin/main`) al empezar | `14ef290b91b1953cc9cf62d68a4f86d0f9361106` |
+| HEAD local al empezar | `14ef290b91b1953cc9cf62d68a4f86d0f9361106` (misma versión, árbol limpio) |
+| Rama remota de respaldo | `backup/pre-portfolio-redesign-20261121-1627` → `14ef290…` |
 | Rama `gh-pages` | `5a01b08` (feb. 2025), contenido antiguo sin relación con la web actual; no se ha tocado |
-
-**Estado remoto del respaldo.** La etiqueta existe en la copia local de
-`C:\Users\Quinto\OneDrive\Escritorio\porfolio-refactor`, pero **no se ha podido
-subir a GitHub**: el entorno de trabajo bloquea el push de etiquetas (HTTP 403)
-y el de la carpeta local solo permite clonar y descargar. Como respaldo remoto
-equivalente se subió la rama `backup/pre-portfolio-redesign-20261121-1627`, que
-apunta exactamente al mismo commit. Para subir también la etiqueta, desde una
-terminal en tu equipo:
-
-```powershell
-cd "C:\Users\Quinto\OneDrive\Escritorio\porfolio-refactor"
-git push origin refs/tags/pre-portfolio-redesign-20261121-1627
-git ls-remote --tags origin pre-portfolio-redesign-20261121-1627
-```
 
 No había cambios locales sin commit, así que no hizo falta checkpoint aparte.
 
@@ -135,7 +120,7 @@ Todo dentro de `portfolio-react/` salvo el CV de la raíz y este documento.
 - `package.json` / `package-lock.json`: `@fontsource-variable/archivo`.
 - `portfolio-react/public/cv/…pdf` y `cv/…pdf`: CV nuevo.
 
-**Sin cambios** frente al respaldo (comprobado con `git diff 335ba96`):
+**Sin cambios** frente al respaldo (comprobado con `git diff 14ef290`):
 `src/projects/**`, `public/visual-planner/**`, `public/img/**`,
 `visual-planner/**`, `ProyectosEstudiosGS/**`, `api/**`, `img/**`,
 `src/app/AppRoutes.tsx`, `main.tsx`, `App.tsx`, `ChatbotWidget.tsx`,
@@ -202,8 +187,6 @@ Abrir la versión anterior **sin borrar nada** (en una rama aparte):
 
 ```powershell
 git fetch origin
-git switch -c revisar-version-anterior pre-portfolio-redesign-20261121-1627
-# o, si no tienes la etiqueta en ese equipo:
 git switch -c revisar-version-anterior origin/backup/pre-portfolio-redesign-20261121-1627
 ```
 
@@ -211,8 +194,8 @@ Recuperar archivos concretos de la versión anterior sobre la rama actual
 (crea cambios nuevos, no reescribe historia):
 
 ```powershell
-git restore --source pre-portfolio-redesign-20261121-1627 -- portfolio-react/src/modules/portfolio
-git restore --source pre-portfolio-redesign-20261121-1627 -- portfolio-react/public/cv cv
+git restore --source origin/backup/pre-portfolio-redesign-20261121-1627 -- portfolio-react/src/modules/portfolio
+git restore --source origin/backup/pre-portfolio-redesign-20261121-1627 -- portfolio-react/public/cv cv
 ```
 
 Volver a publicar la versión anterior sin reescribir historia: crear un
@@ -223,11 +206,11 @@ ejecutar `deploy.ps1`. No se ha ejecutado ninguna restauración.
 
 Por petición expresa, el rediseño se publicó al terminar:
 
-1. `main` avanzó por fast-forward hasta la rama de rediseño (`e49bfc3`).
+1. `main` avanzó por fast-forward hasta la rama de rediseño (`b50c8a9`).
 2. Build de `portfolio-react` y copia de `dist/` a la raíz, igual que
    `deploy.ps1` (solo cambian `index.html` y `assets/`; `cv/`,
    `visual-planner/`, `img/` y los PNG ya eran idénticos).
-3. Commit `356e8dc` ("deploy: publicar el rediseño del portfolio") subido a
+3. Commit `0d26683` ("deploy: publicar el rediseño del portfolio") subido a
    `origin/main`.
 
 Verificado en `https://joseaquinto.github.io/` tras publicar: carga el
@@ -241,7 +224,7 @@ Para volver a la versión anterior en producción sin reescribir historia:
 
 ```powershell
 git switch main
-git revert --no-edit 356e8dc d5b68d1 3b7dc4d
+git revert --no-edit 0d26683 8501141 df5b277
 .\deploy.ps1 -CommitMessage "Volver al portfolio anterior"
 ```
 
