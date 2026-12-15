@@ -443,27 +443,21 @@
   line-height: 1.1;
 }
 
-/* Monograma: las iniciales como placa de ubicación, con banda ámbar */
+/* El mismo dibujo que el icono de la pestaña (public/favicon.svg) */
 .pf-brand__mark {
-  display: inline-grid;
-  place-items: center;
+  display: block;
+  flex-shrink: 0;
   width: 2.25rem;
   height: 2.25rem;
-  border-radius: var(--pf-r-md);
-  background: var(--pf-ink);
-  color: #fff;
-  font-stretch: 75%;
-  font-weight: 800;
-  font-size: 1rem;
-  letter-spacing: 0.02em;
-  box-shadow: inset 0 -4px 0 var(--pf-signal);
 }
 
+/* El nombre solo aparece cuando cabe en una línea */
 .pf-brand__name {
   display: none;
+  white-space: nowrap;
 }
 
-@media (min-width: 26rem) {
+@media (min-width: 32rem) {
   .pf-brand__name {
     display: inline;
   }

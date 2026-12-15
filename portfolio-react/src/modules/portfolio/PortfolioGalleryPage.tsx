@@ -33,10 +33,8 @@ export default function PortfolioGalleryPage() {
     <div className="pf">
       <header className="pf-header">
         <div className="pf-wrap pf-header__bar">
-          <Link to="/" className="pf-brand">
-            <span className="pf-brand__mark" aria-hidden="true">
-              JQ
-            </span>
+          <Link to="/" className="pf-brand" aria-label="Jose Ángel Quinto">
+            <img src="/favicon.svg" alt="" width={36} height={36} className="pf-brand__mark" />
             <span className="pf-brand__name">Jose Ángel Quinto</span>
           </Link>
 
