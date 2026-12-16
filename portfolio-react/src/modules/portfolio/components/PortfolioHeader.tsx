@@ -71,7 +71,7 @@ export default function PortfolioHeader({
     <header className="pf-header">
       <div className="pf-wrap pf-header__bar">
         <SectionLink to="hero" className="pf-brand" aria-label={`${brandName}. ${copy.home}`}>
-          <img src="/favicon.svg" alt="" width={36} height={36} className="pf-brand__mark" />
+          <img src="/favicon.svg" alt="" width={28} height={28} className="pf-brand__mark" />
           <span className="pf-brand__name">{brandName}</span>
         </SectionLink>
 

@@ -447,8 +447,8 @@
 .pf-brand__mark {
   display: block;
   flex-shrink: 0;
-  width: 2.25rem;
-  height: 2.25rem;
+  width: 1.75rem;
+  height: 1.75rem;
 }
 
 /* El nombre solo aparece cuando cabe en una línea */
