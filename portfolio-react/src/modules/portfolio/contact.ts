@@ -1,6 +1,6 @@
 /**
  * Datos de contacto y documentos públicos. Fuente: el CV vigente
- * (public/cv/CV_JoseAngelQuinto_FullStack.pdf).
+ * (public/cv/, una versión por idioma con el mismo contenido).
  */
 export const CONTACT = {
   email: "kinto.097@gmail.com",
@@ -9,5 +9,8 @@ export const CONTACT = {
   sourceRepo: "https://github.com/JoseAQuinto/JoseAQuinto.github.io",
 } as const;
 
-export const CV_FILE_NAME = "CV_JoseAngelQuinto_FullStack.pdf";
-export const CV_HREF = `/cv/${CV_FILE_NAME}`;
+/** Nombre del CV de cada idioma de la web; se sirve desde /cv/. */
+export const CV_FILE_NAMES = {
+  es: "CV_JoseAngelQuinto_FullStack_ES.pdf",
+  en: "CV_JoseAngelQuinto_FullStack.pdf",
+} as const;

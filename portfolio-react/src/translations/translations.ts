@@ -24,8 +24,8 @@ export const translations = {
             cv: {
                 label: "Descargar CV",
                 short: "CV",
-                note: "PDF, en inglés",
-                ariaLabel: "Descargar CV en PDF (en inglés)",
+                note: "PDF",
+                ariaLabel: "Descargar CV en PDF",
             },
             language: {
                 ariaLabel: "Cambiar idioma a inglés",
@@ -376,7 +376,7 @@ export const translations = {
                 github: "GitHub",
                 githubDetail: "Código de mis proyectos",
                 cv: "CV",
-                cvDetail: "PDF, en inglés",
+                cvDetail: "PDF",
                 location: "Ubicación",
                 locationDetail: "Valencia, España. Abierto a remoto",
             },

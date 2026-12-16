@@ -92,6 +92,10 @@ Ruta pública: `/cv/CV_JoseAngelQuinto_FullStack.pdf` (sin cambios). Los tres
 enlaces de descarga (cabecera, hero y contacto) usan esa ruta y el nombre
 `CV_JoseAngelQuinto_FullStack.pdf`.
 
+Desde el 16/12/2026, con la web en español esos enlaces descargan
+`/cv/CV_JoseAngelQuinto_FullStack_ES.pdf`, la traducción del mismo CV con el
+mismo diseño. Si cambia uno, hay que actualizar el otro.
+
 No tuve acceso de lectura a tu carpeta Descargas, así que la comparación se
 hizo con el archivo que adjuntaste. Para confirmarlo contra el original:
 

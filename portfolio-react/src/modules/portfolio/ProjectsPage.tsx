@@ -16,7 +16,7 @@ import ProjectCard from "./components/ProjectCard";
 import ShelfItem from "./components/ShelfItem";
 import { SectionLink } from "./components/SectionLink";
 import SystemMap from "./components/SystemMap";
-import { CONTACT, CV_FILE_NAME, CV_HREF } from "./contact";
+import { CONTACT, CV_FILE_NAMES } from "./contact";
 import { useActiveSection } from "./hooks/useActiveSection";
 import type { CvLink, PortfolioProject } from "./portfolio.types";
 import { scrollToSection } from "./sectionNav";
@@ -54,9 +54,10 @@ export default function ProjectsPage() {
   const activeSection = useActiveSection(SECTION_IDS);
   const page = t.projectsPage;
 
+  const cvFileName = CV_FILE_NAMES[language];
   const cv: CvLink = {
-    href: CV_HREF,
-    fileName: CV_FILE_NAME,
+    href: `/cv/${cvFileName}`,
+    fileName: cvFileName,
     ariaLabel: page.cv.ariaLabel,
   };
 
